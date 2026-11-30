@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NYX'S AI">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+<title>NYX'S AI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><div class="brand"><div class="orb">✦</div><div><h1>NYX'S AI</h1><p>Il tuo agente AI personale</p></div></div><span class="pill" id="status">Pronto</span></header>
+<main>
+<section class="welcome" id="welcome"><div class="hero-orb">✦</div><h2>Ciao, sono NYX.</h2><p>Dimmi cosa vuoi fare. Ti aiuterò a pianificare i passaggi e ti chiederò conferma prima di qualsiasi azione esterna.</p>
+<div class="suggestions"><button class="suggestion">Aiutami a organizzare la giornata</button><button class="suggestion">Crea un progetto</button><button class="suggestion">Spiegami un argomento</button></div></section>
+<section id="messages" class="messages" aria-live="polite"></section>
+</main>
+<div class="composer-wrap"><div id="approval" class="approval hidden"><strong>Conferma necessaria</strong><p id="approvalText"></p><div class="approval-actions"><button id="approve">Conferma</button><button id="cancel" class="secondary">Annulla</button></div></div>
+<form id="chatForm"><textarea id="prompt" rows="1" placeholder="Scrivi ad NYX…" aria-label="Messaggio"></textarea><button class="send" type="submit" aria-label="Invia">↑</button></form>
+<p class="footnote">Le azioni esterne richiederanno sempre la tua approvazione.</p></div>
+</div><script src="app.js"></script>
+</body></html>
